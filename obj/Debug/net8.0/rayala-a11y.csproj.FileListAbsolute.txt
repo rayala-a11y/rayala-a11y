@@ -1,0 +1,5 @@
+/workspaces/rayala-a11y/obj/Debug/net8.0/rayala-a11y.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/rayala-a11y/obj/Debug/net8.0/rayala-a11y.AssemblyInfoInputs.cache
+/workspaces/rayala-a11y/obj/Debug/net8.0/rayala-a11y.AssemblyInfo.cs
+/workspaces/rayala-a11y/obj/Debug/net8.0/rayala-a11y.csproj.CoreCompileInputs.cache
+/workspaces/rayala-a11y/obj/Debug/net8.0/rayala-a11y.sourcelink.json
